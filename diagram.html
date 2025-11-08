@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Workflow Block Diagram</title>
+<style>
+  body { font-family: Arial, sans-serif; background:#f6fbfc; padding:30px; }
+  .canvas { width:100%; max-width:900px; margin:0 auto; }
+  .box {
+    background:#1f6fa8; color:#fff; padding:18px 22px; border-radius:12px;
+    display:inline-block; text-align:center; min-width:180px; font-size:16px;
+    box-shadow:0 6px 16px rgba(0,0,0,0.08);
+  }
+  .box.orange { background:#ff7f66; }
+  .row { display:flex; justify-content:center; gap:30px; margin:22px 0; align-items:center; }
+  .col-center { display:flex; flex-direction:column; align-items:center; gap:20px; }
+  svg { overflow:visible; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="row">
+      <div class="box">Start</div>
+      <div class="box">Topic Investigation</div>
+      <div class="box">Literature Review</div>
+    </div>
+
+    <div class="row">
+      <div class="box">System Design & Planning</div>
+    </div>
+
+    <div class="row">
+      <div class="box">Hardware Implementation</div>
+      <div class="box">Software Development</div>
+      <div class="box">System Integration</div>
+    </div>
+
+    <div class="row">
+      <div class="box">Testing & Evaluation</div>
+      <div class="box">Refinement</div>
+      <div class="box orange">Final Implementation</div>
+    </div>
+
+    <div class="row">
+      <div class="box">End</div>
+    </div>
+
+    <!-- Simple arrows using SVG (visual connector example) -->
+    <svg width="100%" height="160" style="margin-top:-140px; pointer-events:none;">
+      <!-- You can add arrow lines here if you like; kept simple to avoid pixel shifts -->
+    </svg>
+  </div>
+</body>
+</html>
